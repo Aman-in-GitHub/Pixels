@@ -1,0 +1,12 @@
+# Pixels
+
+An app that scans the entire internet for unauthorized use of your faces, images, videos and deepfakes.
+
+![Screenshot](./screenshots/Screenshot_20260214_000255_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000404_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000418_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000428_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000437_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000912_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000718_Pixels.jpg)
+![Screenshot](./screenshots/Screenshot_20260214_000827_Pixels.jpg)

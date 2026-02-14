@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Pixels",
+    "slug": "pixels",
+    "version": "1.0.0",
+    "scheme": "pixels",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "cover",
+      "image": "./assets/images/splash-icon.png",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.amanchand.pixels",
+      "infoPlist": {
+        "NSCameraUsageDescription": "$(PRODUCT_NAME) needs access to your Camera."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.amanchand.pixels",
+      "permissions": ["android.permission.RECORD_AUDIO", "android.permission.CAMERA"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      "expo-dev-client",
+      "expo-web-browser",
+      "expo-image-picker",
+      "react-native-edge-to-edge",
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "$(PRODUCT_NAME) needs access to your Camera."
+        }
+      ],
+      "@rnrepo/expo-config-plugin",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ba021086-3766-41eb-a6f3-d8d4197e842f"
+      }
+    },
+    "owner": "amanchand"
+  }
+}
